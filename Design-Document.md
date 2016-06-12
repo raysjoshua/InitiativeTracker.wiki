@@ -2,7 +2,7 @@
 Create a document that will ease the basic functions of battle in D&D for the DM, through initiative tracking, UI and tab delimited CSV files.
 
 ### Flow
-User will create a tab delimited csv file that will contain all of the necessary information for the program.
+User will create a tab delimited csv file that will contain all of the necessary information for the program.The program will read the csv files in and create the appropriate windows.
  
 Specifically (in order)
 - Initiative 
@@ -12,26 +12,42 @@ Specifically (in order)
 - Max Health (MHP)
 - Current Health (CHP) 
 - Condition.
- The program will read  the csv files in and create the appropriate windows.
 
+### Windows
+**Action Window (DM Only)**
 
-### Turn Window (DM Only)
-Shows the players in order in a list.
-Each entry represents a combatant and the necessary immediate information required for the DM.
+Roll Initiative:
+- When this happens the DM will be able to enter in the initiatives for each of the players
 
-Commands (Right Click): 
-- Add: Allows the DM to add a combatant.
-- Remove: Allows the DM to remove a combatant.
+Next Turn:
+- Moves to the next character in the battle, and checks if any of the current character's condition exists
+
+Import CSV:
+- Imports a tab delimited csv file
+
+**Turn Window (Players)**
+  - Lists all combatants and their respective, and necessary, information for players.
+
+**Turn Window (DM Only)**
+  - Lists all combatants and their respective information for the DM.
+
+Right Click Commands: 
+- Add: 
+  - Add a combatant.
+- Remove: 
+  - Remove a combatant.
 - Condition:
-   - Allows the DM to Add/Remove a condition from the character.
+  - Opens new window where DM can Add/Remove a condition from the character.
 - More Info:
-   - Shows more information about the selected combatant. 
+  - Opens new window where DM Shows more information about the selected combatant. 
 
-### Turn Window (Players)
-Shows the players in order in a list.
-Each entry represents a combatant, and the necessary immediate information for players.
+**Conditions Window (DM Only):**
 
-### Action Window
-Roll Initiative - When this happens the DM will be able to enter in the initiatives for each of the players
-Next Turn: Moves to the next character in the battle, and checks if any of the current character's condition exists
-Import CSV: Imports a tab delimited csv file
+Shows the current conditions that a combatant has. 
+
+Right Click Commands: 
+- Add: 
+  - Add a combatant.
+- Remove Checked: 
+  - Removes all checked conditions for the combatant.
+
