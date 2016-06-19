@@ -1,8 +1,8 @@
 ### Objective: 
-Create a document that will ease the basic functions of battle in D&D for the DM, through initiative tracking, UI and tab delimited CSV files.
+Create a document that will ease the basic functions of battle in D&D for the DM, through initiative tracking, UI and tab delimited CSV files also known as a tsv.
 
 ### Flow
-User will create a tab delimited csv file that will contain all of the necessary information for the program.The program will read the csv files in and create the appropriate windows.
+User will create a tab delimited csv (tsv) file that will contain all of the necessary information for the program.The program will read the tsv files in and create the appropriate windows.
  
 Specifically (in order)
 - Initiative 
@@ -23,7 +23,7 @@ Next Turn:
 - Moves to the next character in the battle, and checks if any of the current character's condition exists
 
 Import CSV:
-- Imports a tab delimited csv file
+- Imports a tab delimited csv file (tsv).
 
 **Turn Window (Players)**
   - Lists all combatants and their respective, and necessary, information for players.
